@@ -17,8 +17,12 @@ Welcome to the **Web Summit Vancouver 2026 Masterclass**! This repository serves
 ### Cloud Credits
 - [Claim your Google Cloud Credits here](https://bit.ly/trygcp-websummit)
 
+### Getting Started
+- **[101: Setup and First Agent](./101/)**: A quick guide to setting up your environment (`uv`, `google-adk`) and building your first basic agent.
+
 ### Codelabs & Workshops
 - **[Building a Multi-Agent System](https://codelabs.developers.google.com/codelabs/production-ready-ai-roadshow/1-building-a-multi-agent-system/building-a-multi-agent-system#0)**
+- **[Evaluating Multi-Agent Systems](https://codelabs.developers.google.com/codelabs/production-ready-ai-roadshow/2-evaluating-multi-agent-systems/evaluating-multi-agent-systems#0)** (Recommended follow-up)
 
 ## Tech Stack
 - **Language**: Python
