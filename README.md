@@ -11,11 +11,14 @@ Welcome to the **Web Summit Vancouver 2026 Masterclass**! This repository serves
 
 ## Resources
 
+### Live Demo
+- [Course Creator Demo App](https://course-creator-757935627251.us-central1.run.app/)
+
 ### Slides
 - [Download / View Slides](https://docs.google.com/presentation/d/1HkCLZqVRIp8uaYo_iaY-xwn5ngEfY7Q_cmwlXV1ROVs/edit?usp=sharing)
 
 ### Cloud Credits
-- [Claim your Google Cloud Credits here](https://bit.ly/trygcp-websummit)
+- [Claim your Google Cloud Credits here](https://bit.ly/trygcp-websummit) (`https://bit.ly/trygcp-websummit`)
 
 ### Getting Started
 - **[101: Setup and First Agent](./101/)**: A quick guide to setting up your environment (`uv`, `google-adk`) and building your first basic agent.
